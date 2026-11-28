@@ -36,8 +36,6 @@ tate-course-project/
 ├── results/
 │   ├── figures/                 # 7 аналітичних графіків
 │   └── exports/                 # Готові CSV для Tableau Public, зведені таблиці Excel та JSON-метрики
-├── tableau/
-│   └── TABLEAU_GUIDE.md         # Покрокова інструкція побудови дашборду в Tableau Public
 ├── README.md
 ├── requirements.txt
 └── .gitignore
