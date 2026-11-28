@@ -1,0 +1,1188 @@
+{
+  "raw_shapes": {
+    "artwork_data.csv": {
+      "rows": 69201,
+      "cols": 20,
+      "missing_total": 219596,
+      "duplicates": 0
+    },
+    "artist_data.csv": {
+      "rows": 3532,
+      "cols": 9,
+      "missing_total": 4113,
+      "duplicates": 0
+    },
+    "country_regions.csv": {
+      "rows": 150,
+      "cols": 3,
+      "missing_total": 0,
+      "duplicates": 0
+    }
+  },
+  "missing_before": {
+    "artworks_year": 5378,
+    "artworks_acquisitionYear": 45,
+    "artworks_medium": 6384,
+    "artworks_width": 3341,
+    "artworks_height": 3341,
+    "artworks_depth": 66687,
+    "artworks_creditLine": 3,
+    "artists_gender": 116,
+    "artists_yearOfBirth": 60,
+    "artists_yearOfDeath": 1304,
+    "artists_placeOfBirth": 492
+  },
+  "clean_log": {
+    "artworks_exact_dups": 0,
+    "artworks_accession_dups": 0,
+    "artists_dups": 0,
+    "year_non_numeric_total": 19,
+    "year_parsed_c1997": 1,
+    "year_nodate_to_nan": 18,
+    "width_non_numeric_raw": 26,
+    "width_ea316_recovered": 1,
+    "height_non_numeric_raw": 1,
+    "width_nonpos_fixed": 0,
+    "height_nonpos_fixed": 0,
+    "artists_gender_filled": 116,
+    "medium_missing_total": 6384,
+    "medium_missing_turner": 6369,
+    "medium_missing_non_turner": 15,
+    "negative_acquisition_lag_count": 20,
+    "implausible_artist_age_nulled": 17
+  },
+  "merge_audit": {
+    "artworks_total": 69201,
+    "matched_to_artists": 69195,
+    "unmatched_to_artists": 6,
+    "artists_enriched_rows": 3532,
+    "artists_with_country_mapped": 3028,
+    "artists_with_placeOfBirth": 3040
+  },
+  "turner_comparison": [
+    {
+      "subset": "Уся колекція Tate (з В. Тернером)",
+      "artworks": 69201,
+      "unique_artists": 3342,
+      "mean_works_per_artist": 20.71,
+      "median_works_per_artist": 2.0,
+      "year_median": 1831.0,
+      "acq_year_median": 1856.0,
+      "lag_mean": 39.53,
+      "lag_median": 30.0,
+      "area_mean_m2": 0.272,
+      "area_median_m2": 0.027,
+      "female_share_known_pct": 3.98
+    },
+    {
+      "subset": "Колекція без спадщини В. Тернера",
+      "artworks": 29812,
+      "unique_artists": 3341,
+      "mean_works_per_artist": 8.92,
+      "median_works_per_artist": 2.0,
+      "year_median": 1969.0,
+      "acq_year_median": 1983.0,
+      "lag_mean": 38.52,
+      "lag_median": 12.0,
+      "area_mean_m2": 0.599,
+      "area_median_m2": 0.153,
+      "female_share_known_pct": 9.37
+    }
+  ],
+  "kpi": {
+    "total_artworks": 69201,
+    "total_artists_table": 3532,
+    "unique_artists_in_artworks": 3342,
+    "turner_artworks": 39389,
+    "turner_share_pct": 56.92,
+    "non_turner_artworks": 29812,
+    "year_min": 1545,
+    "year_max": 2012,
+    "acq_year_min": 1823,
+    "acq_year_max": 2013,
+    "median_lag_all": 30.0,
+    "median_lag_non_turner": 12.0,
+    "mean_lag_non_turner": 38.52,
+    "median_area_all": 0.0272,
+    "median_area_non_turner": 0.1527,
+    "mean_area_non_turner": 0.5987,
+    "female_artists_cnt": 521,
+    "male_artists_cnt": 2895,
+    "female_artists_pct_known": 15.25,
+    "female_artworks_non_turner_pct": 9.37,
+    "ukrainian_artists_cnt": 17,
+    "ukrainian_artworks_cnt": 51
+  },
+  "descriptive_stats": {
+    "year_clean_non_turner": {
+      "count": 24759,
+      "mean": 1940.127,
+      "std": 66.298,
+      "min": 1545.0,
+      "q1": 1920.0,
+      "median": 1969.0,
+      "q3": 1981.0,
+      "max": 2012.0,
+      "iqr": 61.0,
+      "skew": -1.55
+    },
+    "acquisitionYear_non_turner": {
+      "count": 29795,
+      "mean": 1975.93,
+      "std": 35.084,
+      "min": 1823.0,
+      "q1": 1975.0,
+      "median": 1983.0,
+      "q3": 1997.0,
+      "max": 2013.0,
+      "iqr": 22.0,
+      "skew": -1.61
+    },
+    "acquisition_lag_non_turner": {
+      "count": 24722,
+      "mean": 38.521,
+      "std": 57.718,
+      "min": 0.0,
+      "q1": 3.0,
+      "median": 12.0,
+      "q3": 45.0,
+      "max": 419.0,
+      "iqr": 42.0,
+      "skew": 2.17
+    },
+    "artist_age_non_turner": {
+      "count": 24110,
+      "mean": 44.815,
+      "std": 14.337,
+      "min": 5.0,
+      "q1": 34.0,
+      "median": 43.0,
+      "q3": 53.0,
+      "max": 100.0,
+      "iqr": 19.0,
+      "skew": 0.7
+    },
+    "area_m2_non_turner": {
+      "count": 27268,
+      "mean": 0.599,
+      "std": 2.042,
+      "min": 0.0,
+      "q1": 0.05,
+      "median": 0.153,
+      "q3": 0.464,
+      "max": 132.462,
+      "iqr": 0.414,
+      "skew": 21.2
+    },
+    "area_m2_all": {
+      "count": 65834,
+      "mean": 0.272,
+      "std": 1.348,
+      "min": 0.0,
+      "q1": 0.017,
+      "median": 0.027,
+      "q3": 0.122,
+      "max": 132.462,
+      "iqr": 0.105,
+      "skew": 31.25
+    }
+  },
+  "outlier_impact": {
+    "year_clean_non_turner": {
+      "upper_bound": 2072.5,
+      "outlier_count": 2865,
+      "outlier_pct": 11.57,
+      "mean_with_outliers": 1940.127,
+      "mean_without_outliers": 1959.366,
+      "mean_shift_pct": -0.99
+    },
+    "acquisitionYear_non_turner": {
+      "upper_bound": 2030.0,
+      "outlier_count": 4695,
+      "outlier_pct": 15.76,
+      "mean_with_outliers": 1975.93,
+      "mean_without_outliers": 1989.145,
+      "mean_shift_pct": -0.67
+    },
+    "acquisition_lag_non_turner": {
+      "upper_bound": 108.0,
+      "outlier_count": 2910,
+      "outlier_pct": 11.77,
+      "mean_with_outliers": 38.521,
+      "mean_without_outliers": 19.716,
+      "mean_shift_pct": 48.82
+    },
+    "artist_age_non_turner": {
+      "upper_bound": 81.5,
+      "outlier_count": 309,
+      "outlier_pct": 1.28,
+      "mean_with_outliers": 44.815,
+      "mean_without_outliers": 44.297,
+      "mean_shift_pct": 1.16
+    },
+    "area_m2_non_turner": {
+      "upper_bound": 1.085,
+      "outlier_count": 2977,
+      "outlier_pct": 10.92,
+      "mean_with_outliers": 0.599,
+      "mean_without_outliers": 0.218,
+      "mean_shift_pct": 63.52
+    },
+    "area_m2_all": {
+      "upper_bound": 0.278,
+      "outlier_count": 11021,
+      "outlier_pct": 16.74,
+      "mean_with_outliers": 0.272,
+      "mean_without_outliers": 0.046,
+      "mean_shift_pct": 83.07
+    }
+  },
+  "top10_artists": [
+    {
+      "artistId": 558,
+      "artist": "Turner, Joseph Mallord William",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 39389,
+      "median_year": 1823.0,
+      "median_area_m2": 0.021,
+      "share_all_pct": 56.92,
+      "rank": 1
+    },
+    {
+      "artistId": 300,
+      "artist": "Jones, George",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Не вказано",
+      "artworks": 1046,
+      "median_year": 1832.0,
+      "median_area_m2": 0.503,
+      "share_all_pct": 1.512,
+      "rank": 2
+    },
+    {
+      "artistId": 1659,
+      "artist": "Moore, Henry, OM, CH",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 623,
+      "median_year": 1974.0,
+      "median_area_m2": 0.065,
+      "share_all_pct": 0.9,
+      "rank": 3
+    },
+    {
+      "artistId": 138,
+      "artist": "Daniell, William",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 612,
+      "median_year": 1814.0,
+      "median_area_m2": 0.055,
+      "share_all_pct": 0.884,
+      "rank": 4
+    },
+    {
+      "artistId": 747,
+      "artist": "Beuys, Joseph",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Німеччина",
+      "artworks": 578,
+      "median_year": 1979.0,
+      "median_area_m2": 0.313,
+      "share_all_pct": 0.835,
+      "rank": 5
+    },
+    {
+      "artistId": 2638,
+      "artist": "British (?) School",
+      "gender_clean": "Не вказано / Колектив",
+      "country_ua": "Не вказано",
+      "artworks": 388,
+      "median_year": 1833.0,
+      "median_area_m2": 0.017,
+      "share_all_pct": 0.561,
+      "rank": 6
+    },
+    {
+      "artistId": 1738,
+      "artist": "Paolozzi, Sir Eduardo",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 385,
+      "median_year": 1967.0,
+      "median_area_m2": 0.097,
+      "share_all_pct": 0.556,
+      "rank": 7
+    },
+    {
+      "artistId": 186,
+      "artist": "Flaxman, John",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 287,
+      "median_year": 1807.0,
+      "median_area_m2": 0.026,
+      "share_all_pct": 0.415,
+      "rank": 8
+    },
+    {
+      "artistId": 1764,
+      "artist": "Phillips, Esq Tom",
+      "gender_clean": "Чоловіки",
+      "country_ua": "Велика Британія",
+      "artworks": 274,
+      "median_year": 1981.0,
+      "median_area_m2": 0.059,
+      "share_all_pct": 0.396,
+      "rank": 9
+    },
+    {
+      "artistId": 2121,
+      "artist": "Warhol, Andy",
+      "gender_clean": "Чоловіки",
+      "country_ua": "США",
+      "artworks": 272,
+      "median_year": 1976.0,
+      "median_area_m2": 0.421,
+      "share_all_pct": 0.393,
+      "rank": 10
+    }
+  ],
+  "concentration_non_turner": {
+    "top10_artists_share_pct": 15.81,
+    "top50_artists_share_pct": 34.01,
+    "single_work_artists_cnt": 1450,
+    "single_work_artists_pct": 43.4
+  },
+  "medium_summary": [
+    {
+      "medium_group": "Друкована графіка (естамп)",
+      "count_all": 13713,
+      "count_nt": 12030,
+      "median_area_m2": 0.17,
+      "mean_area_m2": 0.291,
+      "median_lag": 6.0,
+      "median_year": 1973.0,
+      "share_all_pct": 19.816,
+      "share_nt_pct": 40.353
+    },
+    {
+      "medium_group": "Живопис (олія / акрил)",
+      "count_all": 5272,
+      "count_nt": 4940,
+      "median_area_m2": 0.619,
+      "mean_area_m2": 1.455,
+      "median_lag": 26.0,
+      "median_year": 1928.0,
+      "share_all_pct": 7.618,
+      "share_nt_pct": 16.571
+    },
+    {
+      "medium_group": "Акварель / Гуаш / Пастель",
+      "count_all": 8238,
+      "count_nt": 4002,
+      "median_area_m2": 0.062,
+      "mean_area_m2": 0.158,
+      "median_lag": 51.0,
+      "median_year": 1903.0,
+      "share_all_pct": 11.904,
+      "share_nt_pct": 13.424
+    },
+    {
+      "medium_group": "Рисунок (графіт / туш / крейда)",
+      "count_all": 30599,
+      "count_nt": 3848,
+      "median_area_m2": 0.042,
+      "mean_area_m2": 0.158,
+      "median_lag": 49.0,
+      "median_year": 1925.0,
+      "share_all_pct": 44.218,
+      "share_nt_pct": 12.908
+    },
+    {
+      "medium_group": "Фотографія",
+      "count_all": 2126,
+      "count_nt": 2119,
+      "median_area_m2": 0.125,
+      "mean_area_m2": 0.676,
+      "median_lag": 17.0,
+      "median_year": 1986.0,
+      "share_all_pct": 3.072,
+      "share_nt_pct": 7.108
+    },
+    {
+      "medium_group": "Скульптура / Інсталяція / Об'єкт",
+      "count_all": 2095,
+      "count_nt": 2090,
+      "median_area_m2": 0.213,
+      "mean_area_m2": 1.366,
+      "median_lag": 23.0,
+      "median_year": 1958.0,
+      "share_all_pct": 3.027,
+      "share_nt_pct": 7.011
+    },
+    {
+      "medium_group": "Інші та змішані техніки",
+      "count_all": 445,
+      "count_nt": 439,
+      "median_area_m2": 0.325,
+      "mean_area_m2": 1.911,
+      "median_lag": 12.0,
+      "median_year": 1975.0,
+      "share_all_pct": 0.643,
+      "share_nt_pct": 1.473
+    },
+    {
+      "medium_group": "Відео та медіамистецтво",
+      "count_all": 329,
+      "count_nt": 329,
+      "median_area_m2": 0.722,
+      "mean_area_m2": 5.758,
+      "median_lag": 4.0,
+      "median_year": 2000.0,
+      "share_all_pct": 0.475,
+      "share_nt_pct": 1.104
+    },
+    {
+      "medium_group": "Не вказано",
+      "count_all": 6384,
+      "count_nt": 15,
+      "median_area_m2": 0.189,
+      "mean_area_m2": 0.278,
+      "median_lag": 4.0,
+      "median_year": 1974.0,
+      "share_all_pct": 9.225,
+      "share_nt_pct": 0.05
+    }
+  ],
+  "pivot_medium_century": {
+    "XVI–XVII ст.": {
+      "Інші та змішані техніки": 0,
+      "Акварель / Гуаш / Пастель": 4,
+      "Відео та медіамистецтво": 0,
+      "Друкована графіка (естамп)": 3,
+      "Живопис (олія / акрил)": 92,
+      "Рисунок (графіт / туш / крейда)": 1,
+      "Скульптура / Інсталяція / Об'єкт": 0,
+      "Фотографія": 0
+    },
+    "XVIII ст.": {
+      "Інші та змішані техніки": 1,
+      "Акварель / Гуаш / Пастель": 306,
+      "Відео та медіамистецтво": 0,
+      "Друкована графіка (естамп)": 146,
+      "Живопис (олія / акрил)": 437,
+      "Рисунок (графіт / туш / крейда)": 186,
+      "Скульптура / Інсталяція / Об'єкт": 13,
+      "Фотографія": 0
+    },
+    "XIX ст.": {
+      "Інші та змішані техніки": 5,
+      "Акварель / Гуаш / Пастель": 638,
+      "Відео та медіамистецтво": 0,
+      "Друкована графіка (естамп)": 1122,
+      "Живопис (олія / акрил)": 1119,
+      "Рисунок (графіт / туш / крейда)": 468,
+      "Скульптура / Інсталяція / Об'єкт": 388,
+      "Фотографія": 0
+    },
+    "XX ст.": {
+      "Інші та змішані техніки": 380,
+      "Акварель / Гуаш / Пастель": 1026,
+      "Відео та медіамистецтво": 159,
+      "Друкована графіка (естамп)": 9581,
+      "Живопис (олія / акрил)": 2929,
+      "Рисунок (графіт / туш / крейда)": 933,
+      "Скульптура / Інсталяція / Об'єкт": 1509,
+      "Фотографія": 1582
+    },
+    "XXI ст.": {
+      "Інші та змішані техніки": 50,
+      "Акварель / Гуаш / Пастель": 31,
+      "Відео та медіамистецтво": 170,
+      "Друкована графіка (естамп)": 575,
+      "Живопис (олія / акрил)": 182,
+      "Рисунок (графіт / туш / крейда)": 56,
+      "Скульптура / Інсталяція / Об'єкт": 140,
+      "Фотографія": 514
+    }
+  },
+  "painting_area_by_century": {
+    "XVI–XVII ст.": {
+      "count": 92,
+      "median": 0.896,
+      "mean": 1.171
+    },
+    "XVIII ст.": {
+      "count": 437,
+      "median": 0.502,
+      "mean": 1.237
+    },
+    "XIX ст.": {
+      "count": 1119,
+      "median": 0.482,
+      "mean": 1.077
+    },
+    "XX ст.": {
+      "count": 2866,
+      "median": 0.687,
+      "mean": 1.661
+    },
+    "XXI ст.": {
+      "count": 165,
+      "median": 0.976,
+      "mean": 2.287
+    }
+  },
+  "test_painting_area_19_vs_20_21": {
+    "n_19": 1119,
+    "median_19": 0.482,
+    "mean_19": 1.077,
+    "n_20_21": 3031,
+    "median_20_21": 0.702,
+    "mean_20_21": 1.695,
+    "mannwhitney_u": 1353782.0,
+    "p_value": 1.7467464200412108e-23
+  },
+  "decade_acquisitions_1900_plus": [
+    {
+      "acquisition_decade": 1900.0,
+      "artworks": 414,
+      "unique_artists": 155,
+      "median_lag": 47.0,
+      "female_works": 1,
+      "known_gender": 414,
+      "non_uk_works": 33,
+      "known_country": 368,
+      "female_share_pct": 0.24,
+      "non_uk_share_pct": 8.97
+    },
+    {
+      "acquisition_decade": 1910.0,
+      "artworks": 613,
+      "unique_artists": 179,
+      "median_lag": 43.0,
+      "female_works": 13,
+      "known_gender": 610,
+      "non_uk_works": 111,
+      "known_country": 573,
+      "female_share_pct": 2.13,
+      "non_uk_share_pct": 19.37
+    },
+    {
+      "acquisition_decade": 1920.0,
+      "artworks": 901,
+      "unique_artists": 297,
+      "median_lag": 47.0,
+      "female_works": 25,
+      "known_gender": 898,
+      "non_uk_works": 204,
+      "known_country": 893,
+      "female_share_pct": 2.78,
+      "non_uk_share_pct": 22.84
+    },
+    {
+      "acquisition_decade": 1930.0,
+      "artworks": 493,
+      "unique_artists": 295,
+      "median_lag": 20.0,
+      "female_works": 41,
+      "known_gender": 488,
+      "non_uk_works": 175,
+      "known_country": 475,
+      "female_share_pct": 8.4,
+      "non_uk_share_pct": 36.84
+    },
+    {
+      "acquisition_decade": 1940.0,
+      "artworks": 726,
+      "unique_artists": 275,
+      "median_lag": 25.0,
+      "female_works": 75,
+      "known_gender": 723,
+      "non_uk_works": 173,
+      "known_country": 715,
+      "female_share_pct": 10.37,
+      "non_uk_share_pct": 24.2
+    },
+    {
+      "acquisition_decade": 1950.0,
+      "artworks": 551,
+      "unique_artists": 303,
+      "median_lag": 20.0,
+      "female_works": 30,
+      "known_gender": 549,
+      "non_uk_works": 240,
+      "known_country": 535,
+      "female_share_pct": 5.46,
+      "non_uk_share_pct": 44.86
+    },
+    {
+      "acquisition_decade": 1960.0,
+      "artworks": 871,
+      "unique_artists": 509,
+      "median_lag": 8.0,
+      "female_works": 67,
+      "known_gender": 866,
+      "non_uk_works": 376,
+      "known_country": 847,
+      "female_share_pct": 7.74,
+      "non_uk_share_pct": 44.39
+    },
+    {
+      "acquisition_decade": 1970.0,
+      "artworks": 6356,
+      "unique_artists": 789,
+      "median_lag": 6.0,
+      "female_works": 422,
+      "known_gender": 6343,
+      "non_uk_works": 1701,
+      "known_country": 6125,
+      "female_share_pct": 6.65,
+      "non_uk_share_pct": 27.77
+    },
+    {
+      "acquisition_decade": 1980.0,
+      "artworks": 3889,
+      "unique_artists": 732,
+      "median_lag": 10.0,
+      "female_works": 306,
+      "known_gender": 3822,
+      "non_uk_works": 1211,
+      "known_country": 3669,
+      "female_share_pct": 8.01,
+      "non_uk_share_pct": 33.01
+    },
+    {
+      "acquisition_decade": 1990.0,
+      "artworks": 6375,
+      "unique_artists": 856,
+      "median_lag": 20.5,
+      "female_works": 604,
+      "known_gender": 5839,
+      "non_uk_works": 1685,
+      "known_country": 5196,
+      "female_share_pct": 10.34,
+      "non_uk_share_pct": 32.43
+    },
+    {
+      "acquisition_decade": 2000.0,
+      "artworks": 4951,
+      "unique_artists": 754,
+      "median_lag": 17.0,
+      "female_works": 764,
+      "known_gender": 4938,
+      "non_uk_works": 3547,
+      "known_country": 4830,
+      "female_share_pct": 15.47,
+      "non_uk_share_pct": 73.44
+    },
+    {
+      "acquisition_decade": 2010.0,
+      "artworks": 1684,
+      "unique_artists": 438,
+      "median_lag": 28.0,
+      "female_works": 369,
+      "known_gender": 1660,
+      "non_uk_works": 967,
+      "known_country": 1592,
+      "female_share_pct": 22.23,
+      "non_uk_share_pct": 60.74
+    }
+  ],
+  "acquisition_highlights": {
+    "turner_bequest_1856_count": 37711,
+    "peak_non_turner_year": 1997,
+    "peak_non_turner_count": 3702,
+    "female_share_1900s": 0.24,
+    "female_share_1970s": 6.65,
+    "female_share_2000s": 15.47,
+    "female_share_2010s": 22.23,
+    "non_uk_share_1900s": 8.97,
+    "non_uk_share_2000s": 73.44,
+    "non_uk_share_2010s": 60.74
+  },
+  "crosstab_gender_channel_pct": {
+    "Жінки": {
+      "Інше": 5.87,
+      "Дарунок (Gift / Presented)": 45.36,
+      "Заповіт / Бенефіція": 3.85,
+      "Не вказано": 0.0,
+      "Передача з іншої установи": 0.18,
+      "Придбання (Purchase)": 44.74
+    },
+    "Чоловіки": {
+      "Інше": 5.11,
+      "Дарунок (Gift / Presented)": 47.84,
+      "Заповіт / Бенефіція": 7.49,
+      "Не вказано": 0.0,
+      "Передача з іншої установи": 1.81,
+      "Придбання (Purchase)": 37.76
+    }
+  },
+  "test_lag_male_vs_female": {
+    "n_male": 22023,
+    "median_male": 13.0,
+    "mean_male": 39.93,
+    "n_female": 2508,
+    "median_female": 7.0,
+    "mean_female": 19.19,
+    "mannwhitney_u": 33098481.5,
+    "p_value": 6.022276348010084e-60
+  },
+  "top15_countries_artists": [
+    {
+      "country_ua": "Велика Британія",
+      "macro_region": "Велика Британія та Ірландія",
+      "artists_cnt": 1515,
+      "female_artists": 204,
+      "artworks_total": 55477,
+      "artists_share_pct": 49.84,
+      "female_artists_pct": 13.47
+    },
+    {
+      "country_ua": "США",
+      "macro_region": "Північна Америка",
+      "artists_cnt": 340,
+      "female_artists": 72,
+      "artworks_total": 2676,
+      "artists_share_pct": 11.18,
+      "female_artists_pct": 21.18
+    },
+    {
+      "country_ua": "Франція",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 158,
+      "female_artists": 19,
+      "artworks_total": 799,
+      "artists_share_pct": 5.2,
+      "female_artists_pct": 12.03
+    },
+    {
+      "country_ua": "Німеччина",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 142,
+      "female_artists": 24,
+      "artworks_total": 1995,
+      "artists_share_pct": 4.67,
+      "female_artists_pct": 16.9
+    },
+    {
+      "country_ua": "Італія",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 80,
+      "female_artists": 5,
+      "artworks_total": 288,
+      "artists_share_pct": 2.63,
+      "female_artists_pct": 6.25
+    },
+    {
+      "country_ua": "Ірландія",
+      "macro_region": "Велика Британія та Ірландія",
+      "artists_cnt": 51,
+      "female_artists": 8,
+      "artworks_total": 335,
+      "artists_share_pct": 1.68,
+      "female_artists_pct": 15.69
+    },
+    {
+      "country_ua": "Польща",
+      "macro_region": "Центральна та Східна Європа",
+      "artists_cnt": 44,
+      "female_artists": 7,
+      "artworks_total": 153,
+      "artists_share_pct": 1.45,
+      "female_artists_pct": 15.91
+    },
+    {
+      "country_ua": "Канада",
+      "macro_region": "Північна Америка",
+      "artists_cnt": 40,
+      "female_artists": 11,
+      "artworks_total": 191,
+      "artists_share_pct": 1.32,
+      "female_artists_pct": 27.5
+    },
+    {
+      "country_ua": "Бельгія",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 37,
+      "female_artists": 1,
+      "artworks_total": 125,
+      "artists_share_pct": 1.22,
+      "female_artists_pct": 2.7
+    },
+    {
+      "country_ua": "Нідерланди",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 35,
+      "female_artists": 3,
+      "artworks_total": 144,
+      "artists_share_pct": 1.15,
+      "female_artists_pct": 8.57
+    },
+    {
+      "country_ua": "Росія",
+      "macro_region": "Центральна та Східна Європа",
+      "artists_cnt": 32,
+      "female_artists": 5,
+      "artworks_total": 342,
+      "artists_share_pct": 1.05,
+      "female_artists_pct": 15.62
+    },
+    {
+      "country_ua": "Швейцарія",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 30,
+      "female_artists": 5,
+      "artworks_total": 224,
+      "artists_share_pct": 0.99,
+      "female_artists_pct": 16.67
+    },
+    {
+      "country_ua": "Бразилія",
+      "macro_region": "Латинська Америка та Кариби",
+      "artists_cnt": 30,
+      "female_artists": 10,
+      "artworks_total": 107,
+      "artists_share_pct": 0.99,
+      "female_artists_pct": 33.33
+    },
+    {
+      "country_ua": "Австрія",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 29,
+      "female_artists": 6,
+      "artworks_total": 144,
+      "artists_share_pct": 0.95,
+      "female_artists_pct": 20.69
+    },
+    {
+      "country_ua": "Іспанія",
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 29,
+      "female_artists": 2,
+      "artworks_total": 193,
+      "artists_share_pct": 0.95,
+      "female_artists_pct": 6.9
+    }
+  ],
+  "region_summary": [
+    {
+      "macro_region": "Велика Британія та Ірландія",
+      "artists_cnt": 1566,
+      "female_artists": 212,
+      "artworks_total": 55812,
+      "artists_share_pct": 44.34
+    },
+    {
+      "macro_region": "Західна та Північна Європа",
+      "artists_cnt": 589,
+      "female_artists": 73,
+      "artworks_total": 4225,
+      "artists_share_pct": 16.68
+    },
+    {
+      "macro_region": "Не вказано",
+      "artists_cnt": 492,
+      "female_artists": 53,
+      "artworks_total": 3117,
+      "artists_share_pct": 13.93
+    },
+    {
+      "macro_region": "Північна Америка",
+      "artists_cnt": 393,
+      "female_artists": 84,
+      "artworks_total": 2914,
+      "artists_share_pct": 11.13
+    },
+    {
+      "macro_region": "Центральна та Східна Європа",
+      "artists_cnt": 173,
+      "female_artists": 28,
+      "artworks_total": 1011,
+      "artists_share_pct": 4.9
+    },
+    {
+      "macro_region": "Азія та Близький Схід",
+      "artists_cnt": 139,
+      "female_artists": 33,
+      "artworks_total": 830,
+      "artists_share_pct": 3.94
+    },
+    {
+      "macro_region": "Латинська Америка та Кариби",
+      "artists_cnt": 93,
+      "female_artists": 27,
+      "artworks_total": 601,
+      "artists_share_pct": 2.63
+    },
+    {
+      "macro_region": "Африка та Океанія",
+      "artists_cnt": 75,
+      "female_artists": 11,
+      "artworks_total": 615,
+      "artists_share_pct": 2.12
+    },
+    {
+      "macro_region": "Інші регіони",
+      "artists_cnt": 12,
+      "female_artists": 0,
+      "artworks_total": 70,
+      "artists_share_pct": 0.34
+    }
+  ],
+  "ukrainian_artists_list": [
+    {
+      "name": "Mikhailov, Boris",
+      "gender_clean": "Чоловіки",
+      "dates": "born 1938",
+      "placeOfBirth": "Kharkov, Ukrayina",
+      "artworks_count": 14
+    },
+    {
+      "name": "Krasinski, Edward",
+      "gender_clean": "Чоловіки",
+      "dates": "1925–2004",
+      "placeOfBirth": "Lutsk, Ukrayina",
+      "artworks_count": 8
+    },
+    {
+      "name": "Nevelson, Louise",
+      "gender_clean": "Жінки",
+      "dates": "1899–1988",
+      "placeOfBirth": "Kiyev, Ukrayina",
+      "artworks_count": 7
+    },
+    {
+      "name": "Meninsky, Bernard",
+      "gender_clean": "Чоловіки",
+      "dates": "1891–1950",
+      "placeOfBirth": "Ukrayina",
+      "artworks_count": 4
+    },
+    {
+      "name": "Kramer, Jacob",
+      "gender_clean": "Чоловіки",
+      "dates": "1892–1962",
+      "placeOfBirth": "Ukrayina",
+      "artworks_count": 4
+    },
+    {
+      "name": "Pasternak, Leonid",
+      "gender_clean": "Чоловіки",
+      "dates": "1862–1945",
+      "placeOfBirth": "Odessa, Ukrayina",
+      "artworks_count": 3
+    },
+    {
+      "name": "Delaunay, Sonia",
+      "gender_clean": "Жінки",
+      "dates": "1885–1979",
+      "placeOfBirth": "Gradizhsk, Ukrayina",
+      "artworks_count": 2
+    },
+    {
+      "name": "Andreenko, Michel",
+      "gender_clean": "Чоловіки",
+      "dates": "1894 –1982",
+      "placeOfBirth": "Odessa, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Archipenko, Alexander",
+      "gender_clean": "Чоловіки",
+      "dates": "1887–1964",
+      "placeOfBirth": "Kiyev, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Malevich, Kazimir",
+      "gender_clean": "Чоловіки",
+      "dates": "1879–1935",
+      "placeOfBirth": "Kiyev, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Liberman, Alexander",
+      "gender_clean": "Чоловіки",
+      "dates": "1912–1999",
+      "placeOfBirth": "Kiyev, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Kopystiansky, Igor",
+      "gender_clean": "Чоловіки",
+      "dates": "born 1954",
+      "placeOfBirth": "L`viv, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Krzywoblocki, Wojciech",
+      "gender_clean": "Чоловіки",
+      "dates": "born 1938",
+      "placeOfBirth": "L'viv, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Mintchine, Abraham",
+      "gender_clean": "Чоловіки",
+      "dates": "1898–1931",
+      "placeOfBirth": "Kiyev, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Mane-Katz",
+      "gender_clean": "Чоловіки",
+      "dates": "1894–1962",
+      "placeOfBirth": "Kremenchug, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Repin, Ilya",
+      "gender_clean": "Чоловіки",
+      "dates": "1844–1930",
+      "placeOfBirth": "Chuguyev, Ukrayina",
+      "artworks_count": 1
+    },
+    {
+      "name": "Kopystiansky, Svetlana",
+      "gender_clean": "Жінки",
+      "dates": "born 1950",
+      "placeOfBirth": "Voronezh, Ukrayina",
+      "artworks_count": 0
+    }
+  ],
+  "corr_n": 22778,
+  "corr_spearman": {
+    "year_clean": {
+      "year_clean": 1.0,
+      "acquisitionYear": 0.6,
+      "acquisition_lag_years": -0.679,
+      "artist_age_at_creation": 0.224,
+      "width_mm": 0.179,
+      "height_mm": 0.142,
+      "area_m2": 0.168
+    },
+    "acquisitionYear": {
+      "year_clean": 0.6,
+      "acquisitionYear": 1.0,
+      "acquisition_lag_years": 0.036,
+      "artist_age_at_creation": 0.088,
+      "width_mm": -0.042,
+      "height_mm": -0.057,
+      "area_m2": -0.051
+    },
+    "acquisition_lag_years": {
+      "year_clean": -0.679,
+      "acquisitionYear": 0.036,
+      "acquisition_lag_years": 1.0,
+      "artist_age_at_creation": -0.196,
+      "width_mm": -0.256,
+      "height_mm": -0.231,
+      "area_m2": -0.254
+    },
+    "artist_age_at_creation": {
+      "year_clean": 0.224,
+      "acquisitionYear": 0.088,
+      "acquisition_lag_years": -0.196,
+      "artist_age_at_creation": 1.0,
+      "width_mm": 0.0,
+      "height_mm": 0.008,
+      "area_m2": 0.004
+    },
+    "width_mm": {
+      "year_clean": 0.179,
+      "acquisitionYear": -0.042,
+      "acquisition_lag_years": -0.256,
+      "artist_age_at_creation": 0.0,
+      "width_mm": 1.0,
+      "height_mm": 0.848,
+      "area_m2": 0.959
+    },
+    "height_mm": {
+      "year_clean": 0.142,
+      "acquisitionYear": -0.057,
+      "acquisition_lag_years": -0.231,
+      "artist_age_at_creation": 0.008,
+      "width_mm": 0.848,
+      "height_mm": 1.0,
+      "area_m2": 0.959
+    },
+    "area_m2": {
+      "year_clean": 0.168,
+      "acquisitionYear": -0.051,
+      "acquisition_lag_years": -0.254,
+      "artist_age_at_creation": 0.004,
+      "width_mm": 0.959,
+      "height_mm": 0.959,
+      "area_m2": 1.0
+    }
+  },
+  "corr_pearson": {
+    "year_clean": {
+      "year_clean": 1.0,
+      "acquisitionYear": 0.526,
+      "acquisition_lag_years": -0.875,
+      "artist_age_at_creation": 0.167,
+      "width_mm": 0.13,
+      "height_mm": 0.096,
+      "area_m2": 0.066
+    },
+    "acquisitionYear": {
+      "year_clean": 0.526,
+      "acquisitionYear": 1.0,
+      "acquisition_lag_years": -0.048,
+      "artist_age_at_creation": 0.095,
+      "width_mm": -0.001,
+      "height_mm": -0.002,
+      "area_m2": 0.014
+    },
+    "acquisition_lag_years": {
+      "year_clean": -0.875,
+      "acquisitionYear": -0.048,
+      "acquisition_lag_years": 1.0,
+      "artist_age_at_creation": -0.142,
+      "width_mm": -0.153,
+      "height_mm": -0.114,
+      "area_m2": -0.07
+    },
+    "artist_age_at_creation": {
+      "year_clean": 0.167,
+      "acquisitionYear": 0.095,
+      "acquisition_lag_years": -0.142,
+      "artist_age_at_creation": 1.0,
+      "width_mm": -0.025,
+      "height_mm": -0.025,
+      "area_m2": -0.015
+    },
+    "width_mm": {
+      "year_clean": 0.13,
+      "acquisitionYear": -0.001,
+      "acquisition_lag_years": -0.153,
+      "artist_age_at_creation": -0.025,
+      "width_mm": 1.0,
+      "height_mm": 0.645,
+      "area_m2": 0.704
+    },
+    "height_mm": {
+      "year_clean": 0.096,
+      "acquisitionYear": -0.002,
+      "acquisition_lag_years": -0.114,
+      "artist_age_at_creation": -0.025,
+      "width_mm": 0.645,
+      "height_mm": 1.0,
+      "area_m2": 0.776
+    },
+    "area_m2": {
+      "year_clean": 0.066,
+      "acquisitionYear": 0.014,
+      "acquisition_lag_years": -0.07,
+      "artist_age_at_creation": -0.015,
+      "width_mm": 0.704,
+      "height_mm": 0.776,
+      "area_m2": 1.0
+    }
+  }
+}
