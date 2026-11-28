@@ -34,7 +34,7 @@ tate-course-project/
 ├── src/
 │   └── run_analysis.py          # Автоматизований пайплайн очищення, розрахунків та побудови графіків
 ├── results/
-│   ├── figures/                 # 7 аналітичних графіків (fig1–fig7) + макет Tableau (fig8)
+│   ├── figures/                 # 7 аналітичних графіків
 │   └── exports/                 # Готові CSV для Tableau Public, зведені таблиці Excel та JSON-метрики
 ├── tableau/
 │   └── TABLEAU_GUIDE.md         # Покрокова інструкція побудови дашборду в Tableau Public
